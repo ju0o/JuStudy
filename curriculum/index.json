@@ -1,0 +1,17 @@
+{
+  "program": "JuStudy — Phase 1: Foundation Gap Repair",
+  "owner": "ju0o",
+  "createdAt": "2026-09-26",
+  "goal": "AI 없이 작은 Full-stack 서비스를 처음부터 만들 수 있고, AI를 쓰면 훨씬 빠르고 안전하게 만드는 사람",
+  "modules": [
+    "m0.json",
+    "m1.json"
+  ],
+  "planned": [
+    { "module": "M2", "title": "React 상태와 폼", "aiLevel": "hint", "status": "미작성 — M1 로그 확인 후 작성" },
+    { "module": "M3", "title": "SQL과 트랜잭션", "aiLevel": "explain", "status": "미작성" },
+    { "module": "M4", "title": "인증·소유권·인가", "aiLevel": "explain", "status": "미작성" },
+    { "module": "M5", "title": "진짜 테스트와 디버깅", "aiLevel": "none", "status": "미작성" }
+  ],
+  "note": "modules 배열에 있는 것만 실행된다. planned는 아직 실행되지 않는다. 앞 모듈 로그를 읽고 작성한 뒤 modules에 추가한다."
+}
